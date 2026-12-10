@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Andrej Trožić — Software Developer, Backend Systems and Infrastructure" width="100%">
+  <img src="./AT95BL-profile/assets/banner.svg" alt="Andrej Trožić — Software Developer, Backend Systems and Infrastructure" width="100%">
 </p>
 
 <p align="center">
