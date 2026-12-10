@@ -11,7 +11,7 @@
 
 ## Engineering systems you can observe and trust
 
-I'm a backend-focused software developer and final-year Software Engineering student at the University of Banja Luka. I started in **C/C++**, where memory and performance are your own problem, moved into **Java and Spring Boot** for structured backend work, and added **Linux, networking and DevOps** through a hands-on internship at m:tel with Zabbix and Prometheus. I like building the tools that watch, secure and explain running systems.
+I'm a backend-focused software developer and final-year Software Engineering student at the University of Banja Luka. I started in **C/C++**, where memory and performance are your own problem, moved into **Java and Spring Boot** for structured backend work, and added **Linux, networking and DevOps** through a hands-on as a DevOps Engineer at m:tel with Zabbix and Prometheus. I like building the tools that watch, secure and explain running systems.
 
 **Open to Software Developing Backend / DevOps roles.**
 
