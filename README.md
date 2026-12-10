@@ -15,12 +15,6 @@ I'm a backend-focused software developer and final-year Software Engineering stu
 
 **Open to Software Developing Backend / DevOps roles.**
 
-## Engineering activity
-
-<p align="center">
-  <img src="./AT95BL-profile/assets/activity.svg" alt="GitHub engineering activity" width="100%">
-</p>
-
 ## Toolbox
 
 **Languages** Java · C/C++ · Python · C# · Bash · JavaScript
