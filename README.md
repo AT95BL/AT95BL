@@ -18,7 +18,7 @@ I'm a backend-focused software developer and final-year Software Engineering stu
 ## Engineering activity
 
 <p align="center">
-  <img src="./assets/activity.svg" alt="GitHub engineering activity" width="100%">
+  <img src="./AT95BL-profile/assets/activity.svg" alt="GitHub engineering activity" width="100%">
 </p>
 
 ## Selected work
